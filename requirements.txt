@@ -1,0 +1,28 @@
+# YOLOv8 依赖
+ultralytics>=8.0.0
+
+# MobileSAM 和通用依赖
+torch>=1.13.0
+torchvision>=0.14.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+pillow>=8.3.0
+matplotlib>=3.3.0
+
+# MobileSAM 相关
+# 注意：MobileSAM 通常需要从 GitHub 安装
+# pip install git+https://github.com/ChaoningZhang/MobileSAM.git
+# 或者克隆仓库后安装：
+# git clone https://github.com/ChaoningZhang/MobileSAM.git
+# cd MobileSAM
+# pip install -e .
+timm>=0.6.0  # MobileSAM 依赖
+
+# ONNX 运行时（用于 MobileSAM 的 ONNX 模型推理）
+onnxruntime>=1.12.0
+
+# 其他常用依赖
+tqdm>=4.64.0
+pyyaml>=5.4.0
+scipy>=1.7.0
+

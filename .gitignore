@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Model files (too large to upload)
+*.pt
+*.pth
+*.onnx
+*.pkl
+weights/
+runs/
+*.zip
+
+# Dataset files (too large)
+detect.v2-roboflow-instant-1--eval-.yolov8/
+*.zip
+*.tar
+*.tar.gz
+
+# Output results
+anygrasp_output/
+cropped_objects/
+test_photo/
+results/
+output/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.txt
+!requirements.txt
+!README.md
+
+# Logs and cache
+*.log
+*.cache
+*.pyc
+labels.cache
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
